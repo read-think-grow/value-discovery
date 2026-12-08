@@ -1,8 +1,110 @@
 {
-  "generated_at": "2026-12-07T13:07:57.161832+08:00",
+  "generated_at": "2026-12-08T16:58:55.907925+08:00",
   "system": "中国上市公司消费者行为雷达 v6.0",
   "brand_count": 15,
   "brands": [
+    {
+      "name": "小米集团",
+      "code": "1810",
+      "market": "港股",
+      "industry": "消费电子",
+      "google": {
+        "growth_1m": -25.0,
+        "growth_3m": -20.3,
+        "recent_value": 51.0
+      },
+      "platforms": {
+        "微博热搜": {
+          "count": 1,
+          "titles": [
+            "卢伟冰称小米18定价4999做不到"
+          ]
+        },
+        "百度热搜": {
+          "count": 0,
+          "titles": []
+        },
+        "知乎热榜": {
+          "count": 0,
+          "titles": []
+        },
+        "抖音总榜": {
+          "count": 0,
+          "titles": []
+        }
+      },
+      "platform_count": 1,
+      "trends": {
+        "google_1m": -25.0,
+        "google_3m": -20.3,
+        "抖音_7d": null,
+        "抖音_30d": null,
+        "抖音_days": 91,
+        "小红书_7d": null,
+        "小红书_30d": null,
+        "小红书_days": 91,
+        "微博_7d": null,
+        "微博_30d": null,
+        "微博_days": 91,
+        "知乎_7d": -100.0,
+        "知乎_30d": null,
+        "知乎_days": 91,
+        "百度_7d": null,
+        "百度_30d": null,
+        "百度_days": 91
+      }
+    },
+    {
+      "name": "宁德时代",
+      "code": "300750",
+      "market": "A股",
+      "industry": "电池",
+      "google": {
+        "growth_1m": -60.9,
+        "growth_3m": -54.4,
+        "recent_value": 36.0
+      },
+      "platforms": {
+        "微博热搜": {
+          "count": 0,
+          "titles": []
+        },
+        "百度热搜": {
+          "count": 0,
+          "titles": []
+        },
+        "知乎热榜": {
+          "count": 1,
+          "titles": [
+            "如何评价「车企排队找宁德做换电」？2027年换电风起云涌，会彻底改变用户心智吗？"
+          ]
+        },
+        "抖音总榜": {
+          "count": 0,
+          "titles": []
+        }
+      },
+      "platform_count": 1,
+      "trends": {
+        "google_1m": -60.9,
+        "google_3m": -54.4,
+        "抖音_7d": null,
+        "抖音_30d": null,
+        "抖音_days": 91,
+        "小红书_7d": null,
+        "小红书_30d": null,
+        "小红书_days": 91,
+        "微博_7d": null,
+        "微博_30d": null,
+        "微博_days": 91,
+        "知乎_7d": null,
+        "知乎_30d": null,
+        "知乎_days": 91,
+        "百度_7d": null,
+        "百度_30d": null,
+        "百度_days": 91
+      }
+    },
     {
       "name": "泡泡玛特",
       "code": "9992",
@@ -102,55 +204,6 @@
       }
     },
     {
-      "name": "小米集团",
-      "code": "1810",
-      "market": "港股",
-      "industry": "消费电子",
-      "google": {
-        "growth_1m": -25.0,
-        "growth_3m": -20.3,
-        "recent_value": 51.0
-      },
-      "platforms": {
-        "微博热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "百度热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "知乎热榜": {
-          "count": 0,
-          "titles": []
-        },
-        "抖音总榜": {
-          "count": 0,
-          "titles": []
-        }
-      },
-      "platform_count": 0,
-      "trends": {
-        "google_1m": -25.0,
-        "google_3m": -20.3,
-        "抖音_7d": null,
-        "抖音_30d": null,
-        "抖音_days": 91,
-        "小红书_7d": null,
-        "小红书_30d": null,
-        "小红书_days": 91,
-        "微博_7d": -100.0,
-        "微博_30d": -100.0,
-        "微博_days": 91,
-        "知乎_7d": null,
-        "知乎_30d": null,
-        "知乎_days": 91,
-        "百度_7d": null,
-        "百度_30d": null,
-        "百度_days": 91
-      }
-    },
-    {
       "name": "东方甄选",
       "code": "1797",
       "market": "港股",
@@ -240,8 +293,8 @@
         "微博_7d": null,
         "微博_30d": null,
         "微博_days": 91,
-        "知乎_7d": -100.0,
-        "知乎_30d": null,
+        "知乎_7d": null,
+        "知乎_30d": -100.0,
         "知乎_days": 91,
         "百度_7d": null,
         "百度_30d": null,
@@ -281,12 +334,12 @@
         "google_1m": -27.9,
         "google_3m": -14.9,
         "抖音_7d": null,
-        "抖音_30d": -100.0,
+        "抖音_30d": null,
         "抖音_days": 91,
         "小红书_7d": null,
         "小红书_30d": null,
         "小红书_days": 91,
-        "微博_7d": null,
+        "微博_7d": -100.0,
         "微博_30d": null,
         "微博_days": 91,
         "知乎_7d": null,
@@ -338,7 +391,7 @@
         "微博_7d": null,
         "微博_30d": null,
         "微博_days": 91,
-        "知乎_7d": null,
+        "知乎_7d": -100.0,
         "知乎_30d": null,
         "知乎_days": 91,
         "百度_7d": null,
@@ -388,7 +441,7 @@
         "微博_30d": null,
         "微博_days": 91,
         "知乎_7d": null,
-        "知乎_30d": null,
+        "知乎_30d": -100.0,
         "知乎_days": 91,
         "百度_7d": null,
         "百度_30d": null,
@@ -434,7 +487,7 @@
         "小红书_30d": null,
         "小红书_days": 91,
         "微博_7d": null,
-        "微博_30d": null,
+        "微博_30d": -100.0,
         "微博_days": 91,
         "知乎_7d": null,
         "知乎_30d": null,
@@ -641,55 +694,6 @@
       }
     },
     {
-      "name": "宁德时代",
-      "code": "300750",
-      "market": "A股",
-      "industry": "电池",
-      "google": {
-        "growth_1m": -60.9,
-        "growth_3m": -54.4,
-        "recent_value": 36.0
-      },
-      "platforms": {
-        "微博热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "百度热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "知乎热榜": {
-          "count": 0,
-          "titles": []
-        },
-        "抖音总榜": {
-          "count": 0,
-          "titles": []
-        }
-      },
-      "platform_count": 0,
-      "trends": {
-        "google_1m": -60.9,
-        "google_3m": -54.4,
-        "抖音_7d": null,
-        "抖音_30d": null,
-        "抖音_days": 91,
-        "小红书_7d": null,
-        "小红书_30d": null,
-        "小红书_days": 91,
-        "微博_7d": null,
-        "微博_30d": null,
-        "微博_days": 91,
-        "知乎_7d": null,
-        "知乎_30d": null,
-        "知乎_days": 91,
-        "百度_7d": null,
-        "百度_30d": null,
-        "百度_days": 91
-      }
-    },
-    {
       "name": "智谱",
       "code": "—",
       "market": "未上市",
@@ -743,48 +747,48 @@
     "抖音总榜": [
       {
         "rank": 1,
-        "title": "上海男篮裁掉拉塞尔"
+        "title": "勇士120:119险胜鹈鹕"
       },
       {
         "rank": 2,
-        "title": "美股12月7日启动23小时交易"
-      },
-      {
-        "rank": 3,
-        "title": "多款国产新装备在航展首秀"
-      },
-      {
-        "rank": 4,
-        "title": "今日大雪"
-      },
-      {
-        "rank": 5,
         "title": "第十六届中国航展"
       },
       {
+        "rank": 3,
+        "title": "推动中国经济航船破浪前行"
+      },
+      {
+        "rank": 4,
+        "title": "多家车企智驾要收费了"
+      },
+      {
+        "rank": 5,
+        "title": "2026我的旅途之最"
+      },
+      {
         "rank": 6,
-        "title": "大同古城落雪氛围感拉满"
+        "title": "请选择你的冬日本命旅行"
       },
       {
         "rank": 7,
-        "title": "绿龙战胜MOUZ"
+        "title": "潮汕XL版鱼丸名不虚传"
       },
       {
         "rank": 8,
-        "title": "马竞5:6贝蒂斯"
+        "title": "杨瀚森有望13日对阵老鹰复出"
       },
       {
         "rank": 9,
-        "title": "特朗普回应华人厨师被殴身亡"
+        "title": "热爱生活的人永远闪闪发光"
       },
       {
         "rank": 10,
-        "title": "雪中悍刀行动画定档"
+        "title": "抖音落日合唱派对宁波场官宣"
       }
     ]
   },
   "meta": {
-    "data_time": "2026-12-07 13:07 CST",
+    "data_time": "2026-12-08 16:58 CST",
     "platforms": [
       "抖音总榜",
       "小红书热榜",
@@ -794,7 +798,7 @@
     ],
     "history": {
       "total_records": 10800,
-      "date_range": "2026-09-08 ~ 2026-12-07",
+      "date_range": "2026-09-09 ~ 2026-12-08",
       "days": 90,
       "companies": 15
     }
