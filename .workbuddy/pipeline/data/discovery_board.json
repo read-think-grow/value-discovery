@@ -1,59 +1,8 @@
 {
-  "generated_at": "2026-12-16T18:33:05.321131+08:00",
+  "generated_at": "2026-12-17T11:52:18.415303+08:00",
   "system": "中国上市公司消费者行为雷达 v6.0",
   "brand_count": 15,
   "brands": [
-    {
-      "name": "腾讯控股",
-      "code": "0700",
-      "market": "港股",
-      "industry": "互联网",
-      "google": {
-        "growth_1m": -27.9,
-        "growth_3m": -14.9,
-        "recent_value": 57.0
-      },
-      "platforms": {
-        "微博热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "百度热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "知乎热榜": {
-          "count": 1,
-          "titles": [
-            "腾讯NBA新签女主播在NBA官方直播中穿短裙高跟疯狂抽象尬舞，对此你怎么看，现在专业直播间也这么扯吗"
-          ]
-        },
-        "抖音总榜": {
-          "count": 0,
-          "titles": []
-        }
-      },
-      "platform_count": 1,
-      "trends": {
-        "google_1m": -27.9,
-        "google_3m": -14.9,
-        "抖音_7d": null,
-        "抖音_30d": -100.0,
-        "抖音_days": 89,
-        "小红书_7d": null,
-        "小红书_30d": null,
-        "小红书_days": 89,
-        "微博_7d": null,
-        "微博_30d": null,
-        "微博_days": 89,
-        "知乎_7d": 0.0,
-        "知乎_30d": null,
-        "知乎_days": 89,
-        "百度_7d": null,
-        "百度_30d": null,
-        "百度_days": 89
-      }
-    },
     {
       "name": "泡泡玛特",
       "code": "9992",
@@ -88,19 +37,19 @@
         "google_3m": -44.1,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -137,19 +86,19 @@
         "google_3m": 6.7,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -186,19 +135,19 @@
         "google_3m": -20.3,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": -100.0,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -235,19 +184,19 @@
         "google_3m": -12.5,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -284,19 +233,68 @@
         "google_3m": -8.3,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
+      }
+    },
+    {
+      "name": "腾讯控股",
+      "code": "0700",
+      "market": "港股",
+      "industry": "互联网",
+      "google": {
+        "growth_1m": -27.9,
+        "growth_3m": -14.9,
+        "recent_value": 57.0
+      },
+      "platforms": {
+        "微博热搜": {
+          "count": 0,
+          "titles": []
+        },
+        "百度热搜": {
+          "count": 0,
+          "titles": []
+        },
+        "知乎热榜": {
+          "count": 0,
+          "titles": []
+        },
+        "抖音总榜": {
+          "count": 0,
+          "titles": []
+        }
+      },
+      "platform_count": 0,
+      "trends": {
+        "google_1m": -27.9,
+        "google_3m": -14.9,
+        "抖音_7d": null,
+        "抖音_30d": null,
+        "抖音_days": 90,
+        "小红书_7d": null,
+        "小红书_30d": null,
+        "小红书_days": 90,
+        "微博_7d": null,
+        "微博_30d": null,
+        "微博_days": 90,
+        "知乎_7d": -100.0,
+        "知乎_30d": null,
+        "知乎_days": 90,
+        "百度_7d": null,
+        "百度_30d": null,
+        "百度_days": 90
       }
     },
     {
@@ -333,19 +331,19 @@
         "google_3m": 8.4,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -382,19 +380,19 @@
         "google_3m": -46.3,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -431,19 +429,19 @@
         "google_3m": -16.3,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -480,19 +478,19 @@
         "google_3m": 72.2,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -529,19 +527,19 @@
         "google_3m": -12.2,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -578,19 +576,19 @@
         "google_3m": 109.5,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -627,19 +625,19 @@
         "google_3m": -23.3,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -676,19 +674,19 @@
         "google_3m": -54.4,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
-        "知乎_7d": -100.0,
+        "微博_days": 90,
+        "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     },
     {
@@ -725,19 +723,19 @@
         "google_3m": -10.0,
         "抖音_7d": null,
         "抖音_30d": null,
-        "抖音_days": 89,
+        "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
-        "小红书_days": 89,
+        "小红书_days": 90,
         "微博_7d": null,
         "微博_30d": null,
-        "微博_days": 89,
+        "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
-        "知乎_days": 89,
+        "知乎_days": 90,
         "百度_7d": null,
         "百度_30d": null,
-        "百度_days": 89
+        "百度_days": 90
       }
     }
   ],
@@ -745,48 +743,48 @@
     "抖音总榜": [
       {
         "rank": 1,
-        "title": "一觉醒来抖音火花开花了"
+        "title": "羊年春晚主题主标识发布"
       },
       {
         "rank": 2,
-        "title": "我国成功发射一箭双星"
+        "title": "广东加入全国下雪群聊"
       },
       {
         "rank": 3,
-        "title": "我的年度总结是吃好玩好"
+        "title": "基层卫生健康发展十五五规划发布"
       },
       {
         "rank": 4,
-        "title": "2027KPL春季赛选手大名单"
+        "title": "谷歌发布新版Gemini智能体"
       },
       {
         "rank": 5,
-        "title": "拉夫罗夫G20回应默茨纳粹言论"
+        "title": "火爆AI圈的JEPA到底是什么"
       },
       {
         "rank": 6,
-        "title": "约基奇莫兰特双双遭驱逐"
+        "title": "C罗双响获生涯991球"
       },
       {
         "rank": 7,
-        "title": "蓝海龟振翅告别高崎机场"
+        "title": "特朗普点名台湾地区领导人"
       },
       {
         "rank": 8,
-        "title": "明年经济三类人群迎利好"
+        "title": "智能设计护航绿色巨轮航行"
       },
       {
         "rank": 9,
-        "title": "哈尔滨冰雪大世界正式开园"
+        "title": "巴黎圣日耳曼2:0马梅洛迪日落"
       },
       {
         "rank": 10,
-        "title": "11月辟谣榜"
+        "title": "弥补了无法坐滚筒洗衣机的遗憾"
       }
     ]
   },
   "meta": {
-    "data_time": "2026-12-16 18:33 CST",
+    "data_time": "2026-12-17 11:52 CST",
     "platforms": [
       "抖音总榜",
       "小红书热榜",
@@ -796,7 +794,7 @@
     ],
     "history": {
       "total_records": 10680,
-      "date_range": "2026-09-17 ~ 2026-12-16",
+      "date_range": "2026-09-18 ~ 2026-12-17",
       "days": 89,
       "companies": 15
     }
