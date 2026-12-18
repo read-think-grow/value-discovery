@@ -1,8 +1,59 @@
 {
-  "generated_at": "2026-12-17T11:52:18.415303+08:00",
+  "generated_at": "2026-12-18T11:08:34.457645+08:00",
   "system": "中国上市公司消费者行为雷达 v6.0",
   "brand_count": 15,
   "brands": [
+    {
+      "name": "腾讯控股",
+      "code": "0700",
+      "market": "港股",
+      "industry": "互联网",
+      "google": {
+        "growth_1m": -27.9,
+        "growth_3m": -14.9,
+        "recent_value": 57.0
+      },
+      "platforms": {
+        "微博热搜": {
+          "count": 0,
+          "titles": []
+        },
+        "百度热搜": {
+          "count": 1,
+          "titles": [
+            "以色列间谍软件公司用AI攻破微信"
+          ]
+        },
+        "知乎热榜": {
+          "count": 0,
+          "titles": []
+        },
+        "抖音总榜": {
+          "count": 0,
+          "titles": []
+        }
+      },
+      "platform_count": 1,
+      "trends": {
+        "google_1m": -27.9,
+        "google_3m": -14.9,
+        "抖音_7d": null,
+        "抖音_30d": null,
+        "抖音_days": 90,
+        "小红书_7d": null,
+        "小红书_30d": null,
+        "小红书_days": 90,
+        "微博_7d": null,
+        "微博_30d": -100.0,
+        "微博_days": 90,
+        "知乎_7d": null,
+        "知乎_30d": -100.0,
+        "知乎_days": 90,
+        "百度_7d": null,
+        "百度_30d": null,
+        "百度_days": 90
+      }
+    },
     {
       "name": "泡泡玛特",
       "code": "9992",
@@ -134,13 +185,13 @@
         "google_1m": -25.0,
         "google_3m": -20.3,
         "抖音_7d": null,
-        "抖音_30d": null,
+        "抖音_30d": -100.0,
         "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
         "小红书_days": 90,
-        "微博_7d": -100.0,
-        "微博_30d": null,
+        "微博_7d": null,
+        "微博_30d": -100.0,
         "微博_days": 90,
         "知乎_7d": null,
         "知乎_30d": null,
@@ -241,55 +292,6 @@
         "微博_30d": null,
         "微博_days": 90,
         "知乎_7d": null,
-        "知乎_30d": null,
-        "知乎_days": 90,
-        "百度_7d": null,
-        "百度_30d": null,
-        "百度_days": 90
-      }
-    },
-    {
-      "name": "腾讯控股",
-      "code": "0700",
-      "market": "港股",
-      "industry": "互联网",
-      "google": {
-        "growth_1m": -27.9,
-        "growth_3m": -14.9,
-        "recent_value": 57.0
-      },
-      "platforms": {
-        "微博热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "百度热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "知乎热榜": {
-          "count": 0,
-          "titles": []
-        },
-        "抖音总榜": {
-          "count": 0,
-          "titles": []
-        }
-      },
-      "platform_count": 0,
-      "trends": {
-        "google_1m": -27.9,
-        "google_3m": -14.9,
-        "抖音_7d": null,
-        "抖音_30d": null,
-        "抖音_days": 90,
-        "小红书_7d": null,
-        "小红书_30d": null,
-        "小红书_days": 90,
-        "微博_7d": null,
-        "微博_30d": null,
-        "微博_days": 90,
-        "知乎_7d": -100.0,
         "知乎_30d": null,
         "知乎_days": 90,
         "百度_7d": null,
@@ -685,7 +687,7 @@
         "知乎_30d": null,
         "知乎_days": 90,
         "百度_7d": null,
-        "百度_30d": null,
+        "百度_30d": -100.0,
         "百度_days": 90
       }
     },
@@ -743,48 +745,48 @@
     "抖音总榜": [
       {
         "rank": 1,
-        "title": "羊年春晚主题主标识发布"
+        "title": "卢拉回应拒绝签署G20宣言"
       },
       {
         "rank": 2,
-        "title": "广东加入全国下雪群聊"
+        "title": "吴宜泽4:0张安达"
       },
       {
         "rank": 3,
-        "title": "基层卫生健康发展十五五规划发布"
+        "title": "海南自贸港发布“成绩单”"
       },
       {
         "rank": 4,
-        "title": "谷歌发布新版Gemini智能体"
+        "title": "东北冰浮堪称抗冻挑战"
       },
       {
         "rank": 5,
-        "title": "火爆AI圈的JEPA到底是什么"
+        "title": "东北猫冬美食大赏"
       },
       {
         "rank": 6,
-        "title": "C罗双响获生涯991球"
+        "title": "抖音热点记忆2026"
       },
       {
         "rank": 7,
-        "title": "特朗普点名台湾地区领导人"
+        "title": "2026旅行收官特别鸣谢"
       },
       {
         "rank": 8,
-        "title": "智能设计护航绿色巨轮航行"
+        "title": "武契奇全票当选前进党新任主席"
       },
       {
         "rank": 9,
-        "title": "巴黎圣日耳曼2:0马梅洛迪日落"
+        "title": "赵心童3:4不敌斯佳辉止步16强"
       },
       {
         "rank": 10,
-        "title": "弥补了无法坐滚筒洗衣机的遗憾"
+        "title": "美股三大指数大幅收涨"
       }
     ]
   },
   "meta": {
-    "data_time": "2026-12-17 11:52 CST",
+    "data_time": "2026-12-18 11:08 CST",
     "platforms": [
       "抖音总榜",
       "小红书热榜",
@@ -794,7 +796,7 @@
     ],
     "history": {
       "total_records": 10680,
-      "date_range": "2026-09-18 ~ 2026-12-17",
+      "date_range": "2026-09-19 ~ 2026-12-18",
       "days": 89,
       "companies": 15
     }
