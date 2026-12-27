@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T11:47:16.934407+08:00",
+  "generated_at": "2026-12-27T11:21:19.959018+08:00",
   "system": "中国上市公司消费者行为雷达 v6.0",
   "brand_count": 15,
   "brands": [
     {
-      "name": "泡泡玛特",
-      "code": "9992",
+      "name": "小米集团",
+      "code": "1810",
       "market": "港股",
-      "industry": "潮玩",
+      "industry": "消费电子",
       "google": {
-        "growth_1m": -32.1,
-        "growth_3m": -44.1,
-        "recent_value": 19.0
+        "growth_1m": -25.0,
+        "growth_3m": -20.3,
+        "recent_value": 51.0
       },
       "platforms": {
         "微博热搜": {
@@ -25,7 +25,7 @@
         "知乎热榜": {
           "count": 1,
           "titles": [
-            "泡泡玛特旗下星星人成为羊年春晚吉祥物，如何评价这次跨界合作？"
+            "如何看待前11月20万元以上汽车品牌销量出炉，小米以38.79万辆超过宝马，位居第二，仅次于特斯拉？"
           ]
         },
         "抖音总榜": {
@@ -35,15 +35,15 @@
       },
       "platform_count": 1,
       "trends": {
-        "google_1m": -32.1,
-        "google_3m": -44.1,
+        "google_1m": -25.0,
+        "google_3m": -20.3,
         "抖音_7d": null,
         "抖音_30d": null,
         "抖音_days": 90,
         "小红书_7d": null,
         "小红书_30d": null,
         "小红书_days": 90,
-        "微博_7d": -100.0,
+        "微博_7d": null,
         "微博_30d": null,
         "微博_days": 90,
         "知乎_7d": null,
@@ -74,14 +74,14 @@
           "titles": []
         },
         "知乎热榜": {
-          "count": 0,
-          "titles": []
-        },
-        "抖音总榜": {
           "count": 1,
           "titles": [
-            "王者荣耀S46新赛季优化汇总"
+            "爱奇艺自制综艺《一年一度笑声大会》，叫板腾讯《喜人奇妙夜3》，你觉得谁会赢？"
           ]
+        },
+        "抖音总榜": {
+          "count": 0,
+          "titles": []
         }
       },
       "platform_count": 1,
@@ -97,7 +97,56 @@
         "微博_7d": null,
         "微博_30d": null,
         "微博_days": 90,
-        "知乎_7d": -100.0,
+        "知乎_7d": null,
+        "知乎_30d": null,
+        "知乎_days": 90,
+        "百度_7d": -100.0,
+        "百度_30d": null,
+        "百度_days": 90
+      }
+    },
+    {
+      "name": "泡泡玛特",
+      "code": "9992",
+      "market": "港股",
+      "industry": "潮玩",
+      "google": {
+        "growth_1m": -32.1,
+        "growth_3m": -44.1,
+        "recent_value": 19.0
+      },
+      "platforms": {
+        "微博热搜": {
+          "count": 0,
+          "titles": []
+        },
+        "百度热搜": {
+          "count": 0,
+          "titles": []
+        },
+        "知乎热榜": {
+          "count": 0,
+          "titles": []
+        },
+        "抖音总榜": {
+          "count": 0,
+          "titles": []
+        }
+      },
+      "platform_count": 0,
+      "trends": {
+        "google_1m": -32.1,
+        "google_3m": -44.1,
+        "抖音_7d": null,
+        "抖音_30d": null,
+        "抖音_days": 90,
+        "小红书_7d": null,
+        "小红书_30d": null,
+        "小红书_days": 90,
+        "微博_7d": null,
+        "微博_30d": null,
+        "微博_days": 90,
+        "知乎_7d": null,
         "知乎_30d": null,
         "知乎_days": 90,
         "百度_7d": null,
@@ -137,55 +186,6 @@
       "trends": {
         "google_1m": 0.0,
         "google_3m": 6.7,
-        "抖音_7d": null,
-        "抖音_30d": null,
-        "抖音_days": 90,
-        "小红书_7d": null,
-        "小红书_30d": null,
-        "小红书_days": 90,
-        "微博_7d": null,
-        "微博_30d": null,
-        "微博_days": 90,
-        "知乎_7d": null,
-        "知乎_30d": null,
-        "知乎_days": 90,
-        "百度_7d": null,
-        "百度_30d": null,
-        "百度_days": 90
-      }
-    },
-    {
-      "name": "小米集团",
-      "code": "1810",
-      "market": "港股",
-      "industry": "消费电子",
-      "google": {
-        "growth_1m": -25.0,
-        "growth_3m": -20.3,
-        "recent_value": 51.0
-      },
-      "platforms": {
-        "微博热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "百度热搜": {
-          "count": 0,
-          "titles": []
-        },
-        "知乎热榜": {
-          "count": 0,
-          "titles": []
-        },
-        "抖音总榜": {
-          "count": 0,
-          "titles": []
-        }
-      },
-      "platform_count": 0,
-      "trends": {
-        "google_1m": -25.0,
-        "google_3m": -20.3,
         "抖音_7d": null,
         "抖音_30d": null,
         "抖音_days": 90,
@@ -747,48 +747,48 @@
     "抖音总榜": [
       {
         "rank": 1,
-        "title": "央行：完善资本市场稳市机制"
+        "title": "曼城2:1纽卡斯尔联"
       },
       {
         "rank": 2,
-        "title": "王者荣耀S46新赛季优化汇总"
+        "title": "北京地铁22号线发车"
       },
       {
         "rank": 3,
-        "title": "热雪新疆e起来"
+        "title": "2026年世界记住哪些中国词"
       },
       {
         "rank": 4,
-        "title": "尼克斯4年2.2亿续约唐斯"
+        "title": "奶呼呼零食大赏"
       },
       {
         "rank": 5,
-        "title": "俄乌互指对方违反停火规定"
+        "title": "伊朗警告美国勿发动攻击"
       },
       {
         "rank": 6,
-        "title": "特朗普将签署芯片管制法案"
+        "title": "2026惠州马拉松正式开跑"
       },
       {
         "rank": 7,
-        "title": "查看你的抖音2026年度回忆"
+        "title": "王楚钦梁靖崑2:1胜温瑞博向鹏"
       },
       {
         "rank": 8,
-        "title": "用一篇长文回顾我的2026"
+        "title": "北京首钢128:104胜广东东阳光"
       },
       {
         "rank": 9,
-        "title": "蒙古国11省遭遇白灾极端天气"
+        "title": "王楚钦2:1击败向鹏"
       },
       {
         "rank": 10,
-        "title": "外交部回应美芯片出口管制法案"
+        "title": "王楚钦谈奥运前心路历程"
       }
     ]
   },
   "meta": {
-    "data_time": "2026-12-26 11:47 CST",
+    "data_time": "2026-12-27 11:21 CST",
     "platforms": [
       "抖音总榜",
       "小红书热榜",
@@ -798,7 +798,7 @@
     ],
     "history": {
       "total_records": 10680,
-      "date_range": "2026-09-27 ~ 2026-12-26",
+      "date_range": "2026-09-28 ~ 2026-12-27",
       "days": 89,
       "companies": 15
     }
